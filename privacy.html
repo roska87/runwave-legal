@@ -11,10 +11,10 @@
 <main>
 <header><a href="en.html"><img src="icono.png" alt="">Runwave</a><a class="lang" href="privacidad.html" hreflang="es" lang="es">Español</a></header>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective December 3, 2026.</p>
+<p class="muted">Effective December 10, 2026.</p>
 
 <div class="card">
-<p><strong>In short:</strong> your runs are read from the Health app on your devices, are not copied to iCloud and never reach our server (only if you connect Garmin and allow it, we receive two yes-or-no answers about them; see "Garmin"). Your workouts and shoes are stored on your device and, if you use iCloud, in your own iCloud account. Only if you use Groups do we store your Groups account and what you share in your groups on our server (see "Groups"). The app has no ads or third-party analytics, and does not sell your information or share it with third parties; what you publish in a group is seen by its members.</p>
+<p><strong>In short:</strong> your runs are read from the Health app on your devices, are not copied to iCloud and never reach our server (only if you connect Garmin and allow it, we receive two yes-or-no answers about them; see "Garmin"). Your workouts and shoes are stored on your device and, if you use iCloud, in your own iCloud account. We only store data on our server if you use Groups (your account and what you share in your groups; see "Groups") or connect Garmin (what we need to send your workouts and, if you allow it, those two answers; see "Garmin"). The app has no ads or third-party analytics, and does not sell your information or share it with third parties; what you publish in a group is seen by its members, and the workouts you send to Garmin stay in your Garmin account.</p>
 </div>
 
 
@@ -52,7 +52,7 @@
 <p>From the app's Settings, "Export My Data" saves a file with your workouts, shoes (without photos), mileage adjustments (except "Set Total"), scheduled workouts and preferences. It does not include Health data. You decide where to save that file or whom to share it with.</p>
 
 <h2>Runwave Pro</h2>
-<p>Runwave Pro is an optional subscription bought on the App Store. Apple processes the payment with your Apple Account: we don't receive your name, your email or your payment details. The app knows whether you have Pro from what the App Store reports on your device. If you also use Groups, the app reports it to our server (see "Groups").</p>
+<p>Runwave Pro is an optional subscription bought on the App Store. Apple processes the payment with your Apple Account: we don't receive your name, your email or your payment details. The app knows whether you have Pro from what the App Store reports on your device. If you also use Groups, the app reports it to our server (see "Groups"). Without Pro, your weekly count of sends to Garmin is kept only on your device.</p>
 
 <h2>Groups</h2>
 <p>Groups is optional: it lets you share workouts with your team, your club or your athletes. If you don't sign in to Groups, the app sends us nothing described in this section.</p>
@@ -69,39 +69,41 @@
 <li>Groups data is not sold or used for advertising. Besides the members of your groups, only Cloudflare, as our hosting provider, and Apple, to confirm your sign-in, revoke the permission when you delete your account and notify us of changes to your Runwave Pro subscription, receive it.</li>
 </ul>
 
-<h2>Garmin (coming soon)</h2>
-<p>We are preparing the option to send your workouts to a Garmin watch. This feature is not in the app yet. When it is available:</p>
+<h2>Garmin</h2>
+<p>Garmin is optional: it lets you send your workouts to a Garmin watch. If you don't start connecting your Garmin Connect account from Runwave, nothing in this section applies.</p>
 <ul>
-<li>It will be optional: it only works if you connect your Garmin Connect account from Runwave. You sign in on Garmin's page; Runwave never sees your password.</li>
-<li>To send workouts we will use the same Runwave server that Groups uses, hosted by Cloudflare, Inc. (Cloudflare Workers and D1, in the eastern United States). On it we will store the access permission that Garmin gives us (encrypted), your Garmin user identifier, a random identifier of your Runwave installation (to know whom that permission belongs to) and the identifiers of the workouts Runwave published to Garmin (to replace them if you send a workout again). Cloudflare processes this data only as our hosting provider.</li>
-<li>We will only send to your Garmin Connect calendar the workouts you choose: name, steps, distances, times, target paces and, if you want, the date. They pass through our server only to be sent; we do not store them there.</li>
-<li>Runwave will not read your Garmin activities or health data.</li>
-<li><strong>Help Improve Runwave (optional, only if you agree):</strong> with Garmin connected, the app asks you once whether your device may send us two yes-or-no answers: whether a Garmin run has ever reached Health, and whether a run from another watch or app arrived in the last month. We store them with your installation's identifier and the date of the last update. Nothing else from Health: no dates, distances or heart rate. They are used only to learn how many runners with Garmin don't get their runs in Health. They are deleted when you turn this off, disconnect Garmin, connect another account or after 3 weeks without an update. You can turn it on or off anytime in Connections ▸ Garmin Connect.</li>
-<li>Garmin-related data will not be sold, will not be shared with anyone other than Cloudflare as our hosting provider, and will not be processed by artificial intelligence systems or used to train, evaluate or improve AI models.</li>
-<li>We keep this data only while your Garmin account is connected. When you disconnect Garmin in the app, we ask Garmin to revoke the permission and immediately delete everything related to your Garmin account from our server. If you remove access from Garmin Connect, Garmin notifies us and we delete it as well. If you start connecting but don't finish, we revoke that permission within an hour.</li>
-<li>To access, correct, delete or export this data, or to withdraw your consent, disconnect Garmin in the app or remove access from Garmin Connect, or write to us.</li>
+<li><strong>When you connect:</strong> you sign in on Garmin's page and choose what to allow. Runwave never sees your password and does not request your activities or health data from Garmin. If Garmin Connect saves your runs to Health, Runwave reads them there, like any other run.</li>
+<li><strong>What we send to Garmin:</strong> only the workouts you choose: name, notes, steps, distances, times, target paces and, if you want, the date. They pass through our server only to be sent; we do not store them there.</li>
+<li><strong>What we store on our server:</strong> the access permission that Garmin gives us (encrypted) and what you allowed with it, your Garmin user identifier and, to know whom that permission belongs to, a fingerprint (hash) of your Runwave installation's random identifier. That identifier stays in your device's keychain and is not synced to iCloud. For each workout you send, we store its identifiers in Runwave and in Garmin, when you sent it and for which day, to replace it if you send it again.</li>
+<li><strong>Where it is stored:</strong> on the same server that Groups uses, hosted by Cloudflare, Inc.: data is stored in Cloudflare D1, in the eastern United States, and Cloudflare Workers handles each request from the nearest data center. Cloudflare processes this data only as our hosting provider. The connection is always encrypted. To limit abuse we use your IP address only briefly, without storing it.</li>
+<li><strong>Help Improve Runwave (optional, only if you agree):</strong> with Garmin connected, the app asks you once each time you connect whether your device may send us two yes-or-no answers: whether a Garmin run has ever reached Health, and whether a run from another watch or app arrived in the last month. We store them with the fingerprint of your installation's identifier, which is linked to your Garmin account, and the date of the last update. Nothing else from Health: no dates, distances or heart rate. They are used only to learn how many runners with Garmin don't get their runs in Health. They are deleted when you turn this off, disconnect Garmin, connect another account or after 3 weeks without an update. You can turn it on or off anytime in Settings › Connections › Garmin Connect.</li>
+<li><strong>Use:</strong> Garmin-related data is not sold and, apart from what we send to Garmin, is not shared with anyone other than Cloudflare as our hosting provider. It is also not processed by artificial intelligence systems or used to train, evaluate or improve AI models.</li>
+<li><strong>How long:</strong> we keep this data while your Garmin account is connected, even if you stop using the app or delete it. If you start connecting but don't finish, within a few hours we delete what was stored and try to have Garmin revoke that permission; you can also remove it yourself from Garmin Connect.</li>
+<li><strong>Disconnecting:</strong> in Runwave › Settings › Connections › Garmin Connect › Disconnect. We ask Garmin to revoke the permission and, as soon as Garmin confirms, we delete everything related to your Garmin account from our server, including for your other devices. If Garmin doesn't respond, the app tells you and stays connected: try again. If you remove access from Garmin Connect, Garmin notifies us and we delete it as well. The database's automatic backups are replaced on their own within 30 days.</li>
+<li>To delete this data or withdraw your consent, disconnect Garmin in the app or remove access from Garmin Connect. To access, correct or export it, write to us.</li>
 <li>What you send to Garmin stays in your Garmin account and is governed by <a href="https://www.garmin.com/privacy/connect/">Garmin's privacy policy</a>; under its terms, Garmin may use what you send.</li>
 </ul>
 
 <h2>Tracking and third parties</h2>
-<p>Runwave does not track you across apps or websites, shows no ads, uses no third-party analytics or SDKs, and does not sell or share data. If you agreed on your device to share analytics with app developers, Apple may send us anonymous crash reports for the app.</p>
+<p>Runwave does not track you across apps or websites, shows no ads, uses no third-party analytics or SDKs, and does not sell your data or share it, except for what you choose to publish in a group or send to Garmin. If you agreed on your device to share analytics with app developers, Apple may send us anonymous crash reports for the app.</p>
 
 <h2>If you write to us</h2>
 <p>If you email us, we use your address and message only to reply. Our support email uses Gmail, by Google. If you want us to delete your messages, just ask.</p>
 
 <h2>How to delete your data</h2>
 <ul>
-<li>To delete what the app stores on your device, delete the app.</li>
+<li>To delete what the app stores on your device, delete the app. The identifier used with Garmin and your Groups session may remain in the device's keychain; they contain no data about your runs.</li>
 <li>To delete the iCloud copy, go to Settings › your name › iCloud, open your account storage, choose Runwave and delete its data.</li>
 <li>Your runs stay in the Health app, where they were recorded. To remove Runwave's access, go to Settings › Privacy &amp; Security › Health › Runwave.</li>
 <li>If you use Groups, before deleting the app delete your account in Runwave › Settings › Groups Account › Delete Account: deleting the app, signing out, or stopping "Sign in with Apple" in your Apple Account settings does not delete what we store on the server. If you already deleted the app, reinstall it, sign in with the same Apple Account and delete it from there.</li>
+<li>If you connected Garmin, disconnect it before deleting the app, in Runwave › Settings › Connections › Garmin Connect: deleting the app does not delete what we store on the server. If you already deleted it, remove Runwave's access from Garmin Connect, or reinstall it on the same device and disconnect.</li>
 </ul>
 
 <h2>Children</h2>
-<p>Runwave is not directed at children under 13. Outside Groups, the app sends us no data about anyone. If we learn that a Groups account belongs to a child under 13, we delete it.</p>
+<p>Runwave is not directed at children under 13. If you don't use Groups or connect Garmin, the app sends us no data about anyone. If we learn that a Groups account or a Garmin connection belongs to a child under 13, we delete it.</p>
 
 <h2>Your rights</h2>
-<p>If you don't use Groups or connect Garmin, we have no information about you to access, correct or delete, other than emails you sent us. If you use Groups, you can change your name in the app and delete your account (see "Groups" for the little that is kept afterwards); to request a copy of what we store about you, or for any other request under Uruguay's Personal Data Protection Law No. 18,331, write to us.</p>
+<p>If you don't use Groups or connect Garmin, we have no information about you to access, correct or delete, other than emails you sent us. If you use Groups, you can change your name in the app and delete your account (see "Groups" for the little that is kept afterwards). If you connected Garmin, disconnecting it deletes what we store. To request a copy of what we store about you, or for any other request under Uruguay's Personal Data Protection Law No. 18,331, write to us.</p>
 
 <h2>Changes to this policy</h2>
 <p>If the way the app handles data changes, we will update this page and its effective date before the change reaches the app.</p>
