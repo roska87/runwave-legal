@@ -14,8 +14,8 @@
 <p class="muted">Effective December 15, 2026.</p>
 
 <div class="card">
-<p><strong>In short:</strong> on iPhone, your runs are read from the Health app on your devices, are not copied to iCloud and never reach our server (only if you connect Garmin and allow it, we receive two yes-or-no answers about them; see "Garmin"). Your workouts and shoes are stored on your device and, if you use iCloud, in your own iCloud account. We only store data on our server if you use Groups (your account and what you share in your groups; see "Groups") or connect Garmin (what we need to send your workouts and, if you allow it, those two answers; see "Garmin"). The app has no ads or third-party analytics, and does not sell your information or share it with third parties; what you publish in a group is seen by its members, and the workouts you send to Garmin stay in your Garmin account.</p>
-<p>On Android, your runs are read from Health Connect and never leave your phone: the app doesn't store them, doesn't send them anywhere and doesn't even have internet access (see "Android and Health Connect").</p>
+<p><strong>In short:</strong> on iPhone, your runs are read from the Health app on your devices, are not copied to iCloud and never reach our server (only if you connect Garmin and allow it, we receive two yes-or-no answers about them; see "Garmin"). Your workouts and shoes are stored on your device and, if you use iCloud, in your own iCloud account. We only store data on our server if you use Groups (your account and what you share in your groups; see "Groups") or connect Garmin (what we need to send your workouts and, if you allow it, those two answers; see "Garmin"). The app has no ads or third-party analytics (except Google's ML Kit on Android; see below), and does not sell your information or share it with third parties; what you publish in a group is seen by its members, and the workouts you send to Garmin stay in your Garmin account.</p>
+<p>On Android, your runs are read from Health Connect and never leave your phone: the app doesn't store them or send them anywhere, except which shoe you wore for each run. The Android app's only internet connection is Google's ML Kit, which removes the background of your shoe photos on the phone and sends Google diagnostic and usage data, never health data or the photo (see "Android and Health Connect").</p>
 </div>
 
 
@@ -32,13 +32,14 @@
 </ul>
 
 <h2>Android and Health Connect</h2>
-<p>On Android, Runwave currently has the workout Library, Summary, History and the details of each run. Groups, Garmin and Runwave Pro aren't on Android yet; this page will be updated before they arrive.</p>
+<p>On Android, Runwave currently has the workout Library, Summary, History, the details of each run and your shoes with their mileage. Groups, Garmin and Runwave Pro aren't on Android yet; this page will be updated before they arrive.</p>
 <ul>
 <li><strong>What it reads:</strong> with your permission, Runwave reads your running sessions from Health Connect (date, duration, whether it was on a treadmill, laps, pauses and which app recorded it), their distance, their elevation gain and your heart rate during them. If you grant the history permission, also the runs from before you connected. A run's route is only read if you ask for it on that run and Health Connect asks you to allow it. It's used to show you your week, your history, your splits and the details of each run.</li>
-<li><strong>Where it stays:</strong> it's read each time you open the app and kept only in the phone's memory while you use it. It isn't stored on the phone, isn't included in the Android backup, isn't written to the app's logs and isn't sent to anyone: the Android app doesn't request internet access. The route is drawn as a line, without a map.</li>
+<li><strong>Where it stays:</strong> it's read each time you open the app and kept only in the phone's memory while you use it. It isn't stored on the phone, isn't included in the Android backup, isn't written to the app's logs and isn't sent to anyone. The only exceptions are which shoe you wore for each run and the "Set Total" adjustment (see "What you create in the app" below). The route is drawn as a line, without a map.</li>
 <li><strong>What it writes:</strong> Runwave doesn't write or change any data in Health Connect.</li>
 <li><strong>Use:</strong> Health Connect data is used only to provide the app's features. It's never used for advertising, sold or shared with third parties. Runwave's use of Health Connect data complies with the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including its Limited Use requirements.</li>
-<li><strong>What you create in the app:</strong> your workouts, your weekly goals and your preferences are stored on your phone. If Android backup is turned on, they're included in the backup in your Google account, which Google manages and encrypts; we have no access to it. That backup contains no health data.</li>
+<li><strong>What you create in the app:</strong> your workouts, your shoes with their photos, notes and mileage adjustments, your weekly goals and your preferences are stored on your phone. So is which shoe you wore for each run, by the identifier Health Connect gives the run and not by its data, and, if you type a shoe's total distance yourself ("Set Total"), the adjustment needed to reach that total. If Android backup is turned on, all of this is included in the backup in your Google account, which Google manages and encrypts; we have no access to it. The backup contains nothing else from Health Connect.</li>
+<li><strong>Photos and ML Kit:</strong> you pick a shoe photo with Android's photo picker or take it with the camera app: Runwave doesn't request access to your gallery or camera. The background is removed on the phone with Google's ML Kit, without sending the photo. Google Play services downloads the ML Kit model, and that's why the Android app connects to the internet: ML Kit sends Google diagnostic and usage data, such as the phone's and app's model and version, a device identifier, the image's format and size (not the image), timings and error codes (see <a href="https://developers.google.com/ml-kit/android-data-disclosure">what Google discloses</a>). It never receives health data. The Android app makes no other internet connections.</li>
 </ul>
 
 <h2>What you create in the app</h2>
@@ -57,10 +58,10 @@
 </ul>
 
 <h2>Camera and photos</h2>
-<p>If you take or choose a photo of a shoe, it is stored on your device and, if you use iCloud, in your iCloud. The app does not ask for access to your whole photo library and does not send the photo anywhere else.</p>
+<p>If you take or choose a photo of a shoe, it is stored on your device and, if you use iCloud, in your iCloud. The app does not ask for access to your whole photo library and does not send the photo anywhere else. On Android, it's also included in the Android backup if it's turned on (see "Android and Health Connect").</p>
 
 <h2>Exporting your data</h2>
-<p>From the app's Settings, "Export My Data" saves a file with your workouts, shoes (without photos), mileage adjustments (except "Set Total"), scheduled workouts and preferences. It does not include Health data. You decide where to save that file or whom to share it with.</p>
+<p>On iPhone, from the app's Settings, "Export My Data" saves a file with your workouts, shoes (without photos), mileage adjustments (except "Set Total"), scheduled workouts and preferences. It does not include Health data. You decide where to save that file or whom to share it with.</p>
 
 <h2>Runwave Pro</h2>
 <p>Runwave Pro is an optional subscription bought on the App Store. Apple processes the payment with your Apple Account: we don't receive your name, your email or your payment details. The app knows whether you have Pro from what the App Store reports on your device. If you also use Groups, the app reports it to our server (see "Groups"). Without Pro, your weekly count of sends to Garmin is kept only on your device.</p>
@@ -96,7 +97,7 @@
 </ul>
 
 <h2>Tracking and third parties</h2>
-<p>Runwave does not track you across apps or websites, shows no ads, uses no third-party analytics or SDKs, and does not sell your data or share it, except for what you choose to publish in a group or send to Garmin. If you agreed on your device to share analytics with app developers, Apple may send us anonymous crash reports for the app. On Android, if you share usage and diagnostics data with Google, Google Play may show us anonymous crash reports for the app.</p>
+<p>Runwave does not track you across apps or websites, shows no ads, uses no third-party analytics or SDKs (except Google's ML Kit on Android, to remove the background of photos; see "Android and Health Connect"), and does not sell your data or share it, except for what you choose to publish in a group or send to Garmin. If you agreed on your device to share analytics with app developers, Apple may send us anonymous crash reports for the app. On Android, if you share usage and diagnostics data with Google, Google Play may show us anonymous crash reports for the app.</p>
 
 <h2>If you write to us</h2>
 <p>If you email us, we use your address and message only to reply. Our support email uses Gmail, by Google. If you want us to delete your messages, just ask.</p>
